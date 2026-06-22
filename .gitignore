@@ -1,0 +1,39 @@
+# Python caches and build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Local virtual environments
+venv/
+.venv/
+env/
+
+# Local/editor files
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# Experiment outputs and generated artifacts
+results/
+*.log
+*.out
+
+# Draft planning/proposal files not needed for source release
+PAPER_OUTLINE.md
+proposal.md
+proposal_lp_residual_dqn_v3.md
+*PLAN*.md
+*plan*.md
+*OUTLINE*.md
+*outline*.md
+
